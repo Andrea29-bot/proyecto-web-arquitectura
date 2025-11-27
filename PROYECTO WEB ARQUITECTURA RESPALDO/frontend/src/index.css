@@ -1,0 +1,66 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.button {
+  background: #2563eb;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #1d4ed8;
+}
+
+.button-small {
+  margin-right: 8px;
+  padding: 5px 8px;
+  background: #4ade80;
+  border: none;
+  cursor: pointer;
+}
+
+.button-small-danger {
+  padding: 5px 8px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
